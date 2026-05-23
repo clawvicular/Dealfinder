@@ -1,0 +1,2 @@
+# Dealfinder uses only the Python standard library at runtime.
+# Pinned here for clarity in case future contributors want to add HTTP/feed libs.
